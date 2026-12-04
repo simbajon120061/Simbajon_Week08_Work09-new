@@ -33,6 +33,9 @@ namespace Payot_Week08_Work09
             empMgr.AddEmployee(emp1);
         }
 
+        private void FrmEmployeeForm_Load(object sender, EventArgs e)
+        {
 
+        }
     }
 }
